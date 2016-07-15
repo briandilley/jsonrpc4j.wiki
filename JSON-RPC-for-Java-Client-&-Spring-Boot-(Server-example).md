@@ -57,3 +57,5 @@ And you're done! When sending requests to your server, please note that setting 
 ```
 curl -H "Content-Type:application/json" -d '{"id":"1","jsonrpc":"2.0","method":"multiplier","params":{"a":5,"b":6}}' http://localhost:8080/calculator
 ```
+
+> The entire example can be found [here](https://github.com/Shmarkus/jsonrpc4j-server-example)
